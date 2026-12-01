@@ -1,1 +1,5 @@
-# aoc-2025
+# Advent of Code
+
+My solutions for [Advent of Code](https://adventofcode.com/)
+
+Written in Python 🐍
